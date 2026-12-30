@@ -38,16 +38,16 @@ p {
 
 spam {
     font-family: "Unbounded", sans-serif;
-    color: #9747FF;
+    color: #12C6A2;
 }
 
 a {
     text-decoration: none;
-    background-color: #9747FF;
+    background-color: #12C6A02;
     padding: 12px 24px;
     border-radius: 5em;
     font-family: "Poppins", sans-serif ;
-    color: #fff;
+    color: #000;
     display: block;
     margin: 24px auto;
     width: 200px;
@@ -55,7 +55,7 @@ a {
 }
 
 a:hover {
-    background-color: #8233E8;
+    background-color: #0f967b;
 }
 
 section img {
